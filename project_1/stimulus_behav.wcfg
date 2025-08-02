@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="stimulus_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="stimulus" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="56.160 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,056.160 ns"></ZoomEndTime>
+      <Cursor1Time time="889.493 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="247"></NameColumnWidth>
+      <ValueColumnWidth column_width="144"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="5" />
+   <wvobject fp_name="/stimulus/HWY_SIG" type="array">
+      <obj_property name="ElementShortName">HWY_SIG[1:0]</obj_property>
+      <obj_property name="ObjectShortName">HWY_SIG[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/stimulus/CNTRY_SIG" type="array">
+      <obj_property name="ElementShortName">CNTRY_SIG[1:0]</obj_property>
+      <obj_property name="ObjectShortName">CNTRY_SIG[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/stimulus/CAR_ON_CNTRY_RD" type="logic">
+      <obj_property name="ElementShortName">CAR_ON_CNTRY_RD</obj_property>
+      <obj_property name="ObjectShortName">CAR_ON_CNTRY_RD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/stimulus/CLK" type="logic">
+      <obj_property name="ElementShortName">CLK</obj_property>
+      <obj_property name="ObjectShortName">CLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/stimulus/CLEAR" type="logic">
+      <obj_property name="ElementShortName">CLEAR</obj_property>
+      <obj_property name="ObjectShortName">CLEAR</obj_property>
+   </wvobject>
+</wave_config>
